@@ -1,6 +1,6 @@
-{
- entities: {
-
+```javascript
+{ 
+  entities: {
     questions: {
       1: {
         id: 1,
@@ -8,7 +8,6 @@
         body: "how to initialise new array",
         owner_id: 11
       },
-
       2: {
         id: 2,
         title: "Global state react",
@@ -45,6 +44,12 @@
         question_id:2,
         owner_id:25
       },
+      12: {
+        id: 12,
+        response: "this is the answer for q1",
+        question_id:3,
+        owner_id:25
+      },
     }
     votes: {
         1: {
@@ -72,5 +77,13 @@
          owner_id:11
         },
     }
-  }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { currentUserId: 25 }
 }
+```
