@@ -13,7 +13,7 @@ Users can't use certain features without logging in (asking questions & respondi
 ### **3. Questions (01/09/2020, 2 days)**
 
 Logged in users can ask questions
-Users can view a list of questions
+Users can view a list of questions displayed along with tags
 
 ### **4. Answer Questions (01/13/2020, 1 day)**
 
