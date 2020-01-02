@@ -60,6 +60,22 @@
  *  `vote` inclusion: { in: [1 0 -1],
     message: "%{value} is not a valid vote" }
 
+# tags
 
+| **column name**        | **data type**           | **details**  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `name`      | string      |   not null |
+
+# taggings
+
+| **column name**        | **data type**           | **details**  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `tag_id`      | integer      |   not null, foreign_key |
+| `question_id` | integer      | not null, foreign_key  |
+
+ *  `tag_id` references `tags`
+ *  `question_id` references `questions`
 
 
