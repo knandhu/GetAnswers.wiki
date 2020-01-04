@@ -6,16 +6,16 @@ Our components are organized as follows:
       *  (main component goes here)
       *  `Footer`
 
-The following routes, defined in App, will render components between `NavBar` and `Footer`.
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 *  `/`
    *  `Home`
 *  `/login`
-   *  `SessionContainer`
-       * `Session`
+   *  `LoginContainer`
+       * `SessionForm`
 *  `/signup`
    *  `SignupContainer`
-       *  `SignUp`
+       *  `SessionForm`
 *  `/index`
    *  `QuestionIndex`
        *  `QuestionIndexItem`
