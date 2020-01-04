@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between `NavBar` an
        * `Session`
 *  `/signup`
    *  `SignupContainer`
-       *  `Signup`
+       *  `SignUp`
 *  `/index`
    *  `QuestionIndex`
        *  `QuestionIndexItem`
