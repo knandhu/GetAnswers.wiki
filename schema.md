@@ -1,4 +1,4 @@
-# users
+## `users`
 
 
 | **column name**        | **data type**           | **details**  |
@@ -14,7 +14,7 @@
   *  index on `email, unique: true`
   *  index on `session_token, unique: true`
 
-# questions
+## `questions`
 
 | **column name**        | **data type**           | **details**  |
 | ------------- |:-------------:| -----:|
@@ -27,7 +27,7 @@
   *  index on `owner_id`
   *  `owner_id` references `users`
 
-# answers
+## `answers`
 
 | **column name**        | **data type**           | **details**  |
 | ------------- |:-------------:| -----:|
@@ -40,7 +40,7 @@
   *  `question_id` references `questions`
   *  index on `owner_id`
 
-# votes
+## `votes`
 
 | **column name**        | **data type**           | **details**  |
 | ------------- |:-------------:| -----:|
@@ -62,14 +62,14 @@
  *  `vote` inclusion: { in: [1 0 -1],
     message: "%{value} is not a valid vote" }
 
-# tags
+## `tags`
 
 | **column name**        | **data type**           | **details**  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `name`      | string      |   not null |
 
-# taggings
+## `taggings`
 
 | **column name**        | **data type**           | **details**  |
 | ------------- |:-------------:| -----:|
