@@ -24,6 +24,7 @@
 |`owner_id` | integer      |    not null, foreign key |
 
   *  index on `title`
+  *  index on `owner_id`
   *  `owner_id` references `users`
 
 # answers
@@ -37,6 +38,7 @@
 
   *  `owner_id` references `users`
   *  `question_id` references `questions`
+  *  index on `owner_id`
 
 # votes
 
@@ -77,5 +79,7 @@
 
  *  `tag_id` references `tags`
  *  `question_id` references `questions`
+ *  index on `tag_id`
+ *  index on `question_id`
 
 
