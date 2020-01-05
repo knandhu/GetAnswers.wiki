@@ -33,12 +33,13 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `response`      | string      |   not null |
-| `question_id` | integer      |    not null |
+| `question_id` | integer      |    not null, foreign key |
 |`owner_id` | integer      |    not null, foreign key |
 
   *  `owner_id` references `users`
   *  `question_id` references `questions`
   *  index on `owner_id`
+  *  index on `question_id`
 
 ## `votes`
 
