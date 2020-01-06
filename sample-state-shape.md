@@ -56,24 +56,21 @@
          id:1,
          voteType:"question",
          vote:1,
-         questionId:1,
          answerId: nil,
          ownerId: 11       
         },
         2: {
           id:2,
-          voteType:"answer"
-          vote: 0
-          questionId:2
-          answerId:nil
+          voteType:"answer",
+          vote: 0,
+          answerId:nil,
           ownerId: 25 
         },
         3: {
          id:3,
          voteType:"question",
-         vote:-1
-         questionId:nil
-         answerId:12
+         vote:-1,
+         answerId:12,
          ownerId:11
         },
     }
