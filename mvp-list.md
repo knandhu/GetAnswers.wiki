@@ -13,6 +13,7 @@ Get Answers, a Stack Overflow clone, is a question and answer site for professio
 ### **3. Questions (01/09/2020, 2 days)**
 
 *  Logged in users can ask questions/create question
+*  Logged in users can be able to edit and delete a question
 *  Users can view a list of questions displayed along with tags
 
 ### **4. Answer Questions (01/13/2020, 1 day)**
