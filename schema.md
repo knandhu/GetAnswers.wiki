@@ -48,14 +48,12 @@
 | `id`      | integer | not null, primary key |
 | `vote_type`      | string      |   not null |
 | `vote`      | integer      |   not null |
-| `question_id` | integer      | foreign_key  |
 |`answer_id` | integer      |   foreign key |
 |`owner_id` | integer      |    not null, foreign key |
 
  *  `owner_id` references `users`
- *  `question_id` references `questions`
  *  `answer_id` references `answers`
- *  index on `[:owner_id, :question_id, :answer_id], unique: true`
+ *  index on `[:owner_id, :answer_id], unique: true`
 
 ##### model constraint
  *  `vote_type` inclusion: { in: [question answer],
