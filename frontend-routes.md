@@ -11,10 +11,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
 *  `/`
    *  `Home`
 *  `/login`
-   *  `LoginContainer`
+   *  `LoginFormContainer`
        * `SessionForm`
 *  `/signup`
-   *  `SignupContainer`
+   *  `SignupFormContainer`
        *  `SessionForm`
 *  `/questions`
    *  `QuestionIndex`
