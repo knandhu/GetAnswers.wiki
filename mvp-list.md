@@ -26,9 +26,5 @@ Get Answers, a Stack Overflow clone, is a question and answer site for professio
 *  Users' can search for questions/read questions based on search keyword
 *  Users' can use keywords or tags to search for questions
 
-### **6. Upvote/Downvote Answer**
-
-*  Users' can upvote/downvote for an answer/create vote 
-*  Users' can see the number of votes for each answer
 
 ### **7. Production README**
