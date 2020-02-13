@@ -1,5 +1,3 @@
-Welcome to the FullStackProject-StackOverflow wiki!
-
 
 
 # Design Documents 
